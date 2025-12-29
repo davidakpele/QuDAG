@@ -1063,7 +1063,7 @@ For deployment details, see [Deployment Guide](/benchmarking/deployment/UNIFIED_
 
 ```bash
 # Clone the repository
-git clone https://github.com/ruvnet/QuDAG
+git clone https://github.com/davidakpele/QuDAG
 cd QuDAG
 
 # Build all components
@@ -1708,9 +1708,9 @@ These benchmarks demonstrate QuDAG's capability to handle high-throughput, low-l
 
 | Platform | Link | Purpose |
 |----------|------|----------|
-| **GitHub** | [ruvnet/QuDAG](https://github.com/ruvnet/QuDAG) | Source code and issues |
+| **GitHub** | [davidakpele/QuDAG](https://github.com/davidakpele/QuDAG) | Source code and issues |
 | **Documentation** | [docs.qudag.io](https://docs.qudag.io) | Comprehensive guides |
-| **Research** | [Research Papers](https://github.com/ruvnet/QuDAG/tree/main/research) | Academic publications |
+| **Research** | [Research Papers](https://github.com/davidakpele/QuDAG/tree/main/research) | Academic publications |
 | **Contributing** | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution guidelines |
 | **Security** | [SECURITY.md](SECURITY.md) | Security policy and reporting |
 
@@ -1718,10 +1718,10 @@ These benchmarks demonstrate QuDAG's capability to handle high-throughput, low-l
 
 | Issue Type | Best Place to Ask |
 |------------|-------------------|
-| **Bug Reports** | [GitHub Issues](https://github.com/ruvnet/QuDAG/issues) |
-| **Feature Requests** | [GitHub Discussions](https://github.com/ruvnet/QuDAG/discussions) |
+| **Bug Reports** | [GitHub Issues](https://github.com/davidakpele/QuDAG/issues) |
+| **Feature Requests** | [GitHub Discussions](https://github.com/davidakpele/QuDAG/discussions) |
 | **Security Issues** | [Security Email](mailto:security@qudag.io) |
-| **Development Questions** | [GitHub Discussions](https://github.com/ruvnet/QuDAG/discussions) |
+| **Development Questions** | [GitHub Discussions](https://github.com/davidakpele/QuDAG/discussions) |
 
 ## 🌟 Conclusion: QuDAG — The Future of Autonomous, Secure AI Systems
 
@@ -1744,6 +1744,6 @@ Licensed under either:
 
 ---
 
-Created by [rUv](https://github.com/ruvnet)
+Created by [rUv](https://github.com/davidakpele)
 
-[GitHub](https://github.com/ruvnet/QuDAG) • [Documentation](https://docs.qudag.io) • [Research](https://github.com/ruvnet/QuDAG/tree/main/research)
+[GitHub](https://github.com/davidakpele/QuDAG) • [Documentation](https://docs.qudag.io) • [Research](https://github.com/davidakpele/QuDAG/tree/main/research)
